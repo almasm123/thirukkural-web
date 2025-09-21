@@ -139,7 +139,7 @@ export function Footer() {
             © {currentYear} Thirukkural App. Made with <Heart className="inline h-4 w-4 text-red-500 fill-current" />{" "}
             for Tamil literature.
           </p>
-          <p className="text-sm text-muted-foreground">Built with Next.js, Framer Motion & Tailwind CSS</p>
+          
         </motion.div>
       </div>
     </footer>
